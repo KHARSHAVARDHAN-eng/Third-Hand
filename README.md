@@ -15,6 +15,11 @@ two minutes. Same agent, same eight tools, same code. Only the manifest changes.
 
 ---
 
+## Proof
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0d91e1b7-71af-40b1-8350-4fb8565cc8e5" />
+
+
 ## The problem
 
 Someone is standing at a broken machine. The knowledge they need exists — it's
